@@ -1,0 +1,13 @@
+
+> aeza-funnel@0.1.0 dev
+> next dev --port 5000
+
+▲ Next.js 16.2.3 (Turbopack)
+- Local:         http://localhost:5000
+- Network:       http://198.18.0.1:5000
+✓ Ready in 333ms
+Creating turbopack project { dir: 'D:\\Code projects\\Landing pages\\Variant A', testMode: true }
+
+ GET / 200 in 315ms (next.js: 102ms, application-code: 213ms)
+ GET / 200 in 93ms (next.js: 3ms, application-code: 90ms)
+ GET / 200 in 65ms (next.js: 4ms, application-code: 61ms)

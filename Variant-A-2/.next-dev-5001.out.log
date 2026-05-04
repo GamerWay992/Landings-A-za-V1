@@ -1,0 +1,14 @@
+
+> aeza-funnel@0.1.0 dev
+> next dev --webpack --port 5001
+
+▲ Next.js 16.2.3 (webpack)
+- Local:         http://localhost:5001
+- Network:       http://198.18.0.1:5001
+✓ Ready in 329ms
+
+ GET / 200 in 1882ms (next.js: 1601ms, application-code: 281ms)
+ GET / 200 in 1891ms (next.js: 1608ms, application-code: 283ms)
+ GET / 200 in 102ms (next.js: 4ms, application-code: 98ms)
+ GET / 200 in 96ms (next.js: 66ms, application-code: 30ms)
+ GET / 200 in 233ms (next.js: 4ms, application-code: 229ms)
